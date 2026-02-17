@@ -1,0 +1,5 @@
+ErrorName,ServerID,Status,LastUpdateTime
+Database Connection,1,In Progress,30-10-2023 08:15
+Disk Space Full,2,Automatic,30-10-2023 08:16
+CPU Overload,1,Not Opened,30-10-2023 08:17
+Network Disruption,3,Fixed,30-10-2023 08:18

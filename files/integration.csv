@@ -1,0 +1,5 @@
+PipelineName,Environment,Branch,Status,LastRunTimestamp
+SQL-Analyze-Dev,Dev,Feature-123,Success,30-10-2023 08:00
+SQL-Deploy-Dev,Dev,Main,Success,30-10-2023 08:05
+SQL-Test-Dev,Dev,Feature-124,Failed,30-10-2023 08:10
+SQL-Analyze-Prod,Production,Main,Success,30-10-2023 08:15

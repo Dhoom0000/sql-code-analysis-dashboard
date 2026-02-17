@@ -1,0 +1,5 @@
+ServerName,ServerAddress,CPUUsage,Cycles,IO,LastUpdate,ServerHealth
+Server A,192.168.1.101,30%,5000,4GB,30-10-2023 08:00,Good
+Server B,192.168.1.102,20%,4000,8GB,30-10-2023 08:01,Fair
+Server C,192.168.1.103,40%,6000,2GB,30-10-2023 08:02,Excellent
+Server D,192.168.1.104,25%,4500,6GB,30-10-2023 08:03,Good
